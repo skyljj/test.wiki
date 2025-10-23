@@ -1,5 +1,3 @@
-Welcome to the test wiki!
-
 #!/bin/bash
 # PowerFlex 4.6+ API login + fetch non-compliant resources
 # Requires: curl, jq
